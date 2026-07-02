@@ -31,46 +31,47 @@ Step-by-step guide:
 
 "test:run": "vitest run" startet die Tests einmal und beendet danach den Prozess. 
 
-5.Projektstruktur und Datei mit Code erstellen.
+5. Projektstruktur und Datei mit Code erstellen.
 
-6.Testdatei erstellen
+6. Testdatei erstellen
 
-In Vitest definiert test einen einzelnen Test, und expect wird für assertions verwendet. Wenn eine assertion fehlschlägt, schlägt der Test fehl.
+  In Vitest definiert test einen einzelnen Test, und expect wird für assertions verwendet. Wenn eine assertion fehlschlägt, schlägt der Test fehl.
 
-'describe' gruppiert zusammengehörige Tests.
+  'describe' gruppiert zusammengehörige Tests.
 
-'test' beschreibt eine konkrete Prüfung.
+  'test' beschreibt eine konkrete Prüfung.
 
-'expect' beschreibt das erwartete Ergebnis.
+  'expect' beschreibt das erwartete Ergebnis.
 
-'toBe' prüft einfache Werte: Zahl, String, Boolean.
+  'toBe' prüft einfache Werte: Zahl, String, Boolean.
 
-'toThrow' prüft, ob eine Funktion einen Fehler wirft.
+  'toThrow' prüft, ob eine Funktion einen Fehler wirft.
 
-7.Tests starten
+7. Tests starten
 
-npm run test
+  npm run test
 
-8.Tests nur einmal ausführen
+8. Tests nur einmal ausführen
 
-npm run test:run
+  npm run test:run
 
-9.Tests für Arrays hinzufügen
+9. Tests für Arrays hinzufügen
 
-'toBe' vergleicht einfache Werte oder dieselbe Referenz.
+  'toBe' vergleicht einfache Werte oder dieselbe Referenz.
 
-'toEqual' vergleicht den Inhalt von Objekten und Arrays.
+  'toEqual' vergleicht den Inhalt von Objekten und Arrays.
 
 10. Asynchronen Test hinzufügen
   
-  Asynchroner Code gibt oft ein Promise zurück.
+    Asynchroner Code gibt oft ein Promise zurück.
   
-  'resolves' prüft, ob ein Promise erfolgreich abgeschlossen wird.
+    'resolves' prüft, ob ein Promise erfolgreich abgeschlossen wird.
   
-  'rejects' prüft, ob ein Promise mit Fehler abgelehnt wird.
+    'rejects' prüft, ob ein Promise mit Fehler abgelehnt wird.
   
-  'async/await' wartet auf das Ergebnis.
+    'async/await' wartet auf das Ergebnis.
+    
 11. Mock-Funktion hinzufügen
   
-  Mock bedeutet: Eine echte Funktion ist durch eine kontrollierte Testfunktion ersetzt. vi.fn() erzeugt eine Mock-Function.
+    Mock bedeutet: Eine echte Funktion ist durch eine kontrollierte Testfunktion ersetzt. vi.fn() erzeugt eine Mock-Function.
 
